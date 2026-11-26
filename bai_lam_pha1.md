@@ -3,7 +3,7 @@
 - **Mã đề:** 08
 - **Họ tên:** Trần Đức Tài
 - **Lớp:** CNTT3
-- **Link repository Pha1:** 
+- **Link repository Pha1:** https://github.com/TranDucTaiCNTT3/HNKS26CNTT3_PromptAI_H02_Pha1-v-HNKS26CNTT3_PromptAI_H02_Pha2/blob/3daeb35e74287617f9b1ec1cb16cd2feb0695192/bai_lam_pha1.md
 
 > Pha 1 (70 phút đầu, KHÔNG dùng AI). Viết xong, kéo thả file này vào repository Pha1 trước mốc giờ giám thị công bố.
 
