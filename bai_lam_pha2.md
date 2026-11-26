@@ -3,7 +3,7 @@
 - **Mã đề:** 08
 - **Họ tên:** Trần Đức Tài
 - **Lớp:** CNTT3
-- **Link repository Pha2:**
+- **Link repository Pha2:** https://github.com/TranDucTaiCNTT3/HNKS26CNTT3_PromptAI_H02_Pha1-v-HNKS26CNTT3_PromptAI_H02_Pha2/blob/5e172a9039fddcc76cad69db6a855ae1609935a1/bai_lam_pha2.md
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
 
 > Pha 2 (20 phút cuối). Mỗi mục: mở cuộc trò chuyện mới, gửi nguyên văn prompt đã viết trong bai_lam_pha1.md, dán câu trả lời và link chia sẻ vào đây. Xong, kéo thả file này vào repository Pha2.
